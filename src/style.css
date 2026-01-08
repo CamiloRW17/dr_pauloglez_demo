@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+
+/* === TUS ESTILOS PERSONALIZADOS === */
+
+@import "tailwindcss";
+
+@theme {
+  --color-med-navy: #0f172a;
+  --color-med-blue: #0284c7;
+  --color-med-light: #e0f2fe;
+  --color-med-white: #ffffff;
+  
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Fade In Up */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animación del Modal */
+@keyframes modalPop {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.animate-modal {
+    animation: modalPop 0.4s ease-out;
+}
+
+/* WhatsApp Float */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 90;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
